@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f7f9fc;
+    color: #2e2e2e;
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 280px;
+    background: linear-gradient(to bottom, #5f7ea8, #7fa2c9);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.sidebar img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.8);
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+}
+
+.role {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* SOCIAL */
+.social a {
+    color: white;
+    font-size: 18px;
+    margin: 0 8px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.social a:hover {
+    transform: translateY(-3px);
+}
+
+/* SIDE NAV */
+.side-nav {
+    margin-top: 30px;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 12px 0;
+    font-weight: 600;
+    opacity: 0.95;
+}
+
+.side-nav a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.section h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.section.gray {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 14px;
+}
+
+/* SKILLS – same style as old spans */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-btn {
+    background: #92099e;      /* matches old purple skill color */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: default;          /* non-clickable */
+}
+
+/* PROJECTS – same style as old cards */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-btn {
+    background: #ffffff;
+    border: none;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: bold;
+    cursor: default;          /* non-clickable */
+}
+
+/* CONTACT – simple button */
+.contact-btn {
+    background: #92099e;      /* matches skill buttons */
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
